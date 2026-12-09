@@ -1,12 +1,11 @@
 ## Build a Powerful Dating Community 🚀
 
-### The Open Source Enterprise-Ready Dating Web App Builder
+### The Open-Source, Enterprise-Ready Dating Web App Builder
 
-🏁 _**Launch the Best Social Dating Service based on your Innovative & Unique Ideas** in just a few clicks thanks to pH7Builder. An **[enterprise-grade CMS](https://ph7builder.com)** specifically **designed for Social Dating Web apps** and community platforms_ 💚
+🏁 *Bring your unique ideas to life in just a few clicks with **pH7Builder**, an open-source, [enterprise-grade software platform](https://ph7builder.com) specifically designed for building dating web apps, social networks and online communities.* 💚
 
+**✅ Create the social dating experience your users truly want! 😍**
 
-__✅ Let's create the "Social Dating" app your users want 😍__
+- 👉 Powered by the open-source [pH7Builder SocialApp Engine](https://github.com/pH7Software/pH7-Social-Dating-CMS) 🚀
 
-  * 👉 The open-source [pH7Builder SocialApp](https://github.com/pH7Software/pH7-Social-Dating-CMS) Engine 🚀
-
-### pH7CMS is not your typical Web Dating Builder!
+### pH7Builder Is More Than Just a Dating Website Builder!
