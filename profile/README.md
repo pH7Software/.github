@@ -1,17 +1,25 @@
-# pH7Software
+## Build a Powerful Dating Community 🚀
 
-Open-source software for independently owned dating websites, matchmaking services and online communities.
+### The Open-Source, Enterprise-Ready Dating Web App Builder
 
-Our main project is **[pH7Builder](https://ph7builder.com/)** (formerly pH7CMS), a self-hosted PHP application created by [Pierre-Henry Soria](https://github.com/pH-7). It includes foundations for member profiles, discovery and matching, messaging, memberships, moderation and administration. Features depend on the modules and services you configure.
+🏁 *Bring your unique ideas to life in just a few clicks with **pH7Builder**, an open-source, [enterprise-grade software platform](https://ph7builder.com/) specifically designed for building dating web apps, social networks and online communities.* 💚
 
-You can inspect and customise the source, choose your own hosting and keep control of your code and member data. The pH7Builder core is licensed under **[MIT](https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/18.x/LICENSE.md)**.
+**✅ Create the social dating experience your users truly want! 😍**
+
+- 👉 Powered by the open-source [pH7Builder SocialApp Engine](https://github.com/pH7Software/pH7-Social-Dating-CMS) 🚀
+
+### pH7Builder Is More Than Just a Dating Website Builder!
+
+pH7Builder is a self-hosted PHP application created by [Pierre-Henry Soria](https://github.com/pH-7). It provides foundations for member profiles, discovery and matching, messaging, memberships, moderation and administration. Available features depend on the modules and services you configure.
+
+Customise the source, choose your own hosting and retain control of your code and member data. The pH7Builder core is [MIT-licensed](https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/18.x/LICENSE.md).
 
 ## Get started
 
-- **[pH7Builder website](https://ph7builder.com/):** Understand the software and its use cases.
-- **[Free blueprint generator](https://ph7builder.com/build/):** Describe your dating or community product and download a portable YAML blueprint and coding-agent prompt. The tool does not deploy an application.
 - **[Get pH7Builder](https://ph7builder.com/get-started/):** Installation options and requirements.
 - **[Source code](https://github.com/pH7Software/pH7-Social-Dating-CMS):** Explore the application and contribute.
+- **[Free blueprint generator](https://ph7builder.com/build/):** Plan your dating or community product with a portable YAML blueprint and coding-agent prompt. This planning tool does not deploy an application.
+- **[pH7Builder website](https://ph7builder.com/):** Learn more about the software and its use cases.
 - **[Published releases](https://github.com/pH7Software/pH7-Social-Dating-CMS/releases):** Download a supported release rather than an unreleased development branch.
 - **[Installation and upgrade guides](https://github.com/pH7Software/pH7-Social-Dating-CMS/tree/18.x/docs):** Use the documentation matching your release.
 
